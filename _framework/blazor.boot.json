@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "VD2AppWebTest",
   "resources": {
-    "hash": "sha256-53v280JLzl6xiQT9chuYf44+lnRptclz4dZKeGDZlxw=",
+    "hash": "sha256-mLiS9Vl84mXP8KT43vp7tvdSlr8kFq9O1rz2DIYJ2ZY=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-4g0GzvOXSwZvTLca4PrWJkoeltz+V9IF/hEFDcnVros="
     },
@@ -111,7 +111,7 @@
       "System.wasm": "sha256-YSihFa+YInKtLQNBZCK8pNPmas5a97BeIhBK9Cl2Qx8=",
       "netstandard.wasm": "sha256-MjYHLQ6ee9bjPrJqe7H6COtQAW52W9HQce75ChAvnIs=",
       "System.Private.CoreLib.wasm": "sha256-wERVcUiHFyN+AP+9M3f35Ql3r5gsQT8V9GV/rWXWEXg=",
-      "VD2AppWebTest.wasm": "sha256-bTcVKUMlMcl38aKt5KCqNt7yCiQYhJUUihtuNetcxwk="
+      "VD2AppWebTest.wasm": "sha256-CMjdwE58P61tFf6HsRhh6+UNaAET6yOZKJKmFikoz5g="
     }
   },
   "cacheBootResources": true,
