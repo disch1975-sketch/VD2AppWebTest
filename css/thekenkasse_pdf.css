@@ -10,7 +10,6 @@ html, body {
     height: 100%;
     overflow: auto;
     background: transparent;
-    
 }
 
 /* =========================================================
@@ -47,41 +46,39 @@ main,
 
 .thekenkasse-pdf-title {
     text-align: center;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
 }
 
     .thekenkasse-pdf-title .title-line,
     .thekenkasse-pdf-title .date-line {
-        font-size: 20px;
+        font-size: 18px;
         font-weight: 600;
         color: #333;
     }
 
     .thekenkasse-pdf-title .date-line {
-        margin-top: 2px;
+        margin-top: 1px;
+        font-size: 15px;
         font-weight: 500;
         color: #555;
     }
-
-
 
 /* =========================================================
    📊 CONTENT
 ========================================================= */
 
 .thekenkasse-content h2 {
-    font-size: 12px;
-    margin-top: 4px;
+    font-size: 11px;
+    margin: 2px 0 3px 0;
     border-bottom: 1px solid #ddd;
-    padding-bottom: 3px;
+    padding-bottom: 2px;
 }
 
 .thekenkasse-content {
     width: 100% !important;
-    max-width: none; 
+    max-width: none;
     box-sizing: border-box;
 }
-
 
 /* =========================================================
    📋 FILTER
@@ -89,15 +86,16 @@ main,
 
 .filter-row {
     display: flex;
-    gap: 60px;
+    gap: 40px;
     flex-wrap: wrap;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
     justify-content: center;
+    font-size: 11px;
 }
 
 .filter-item {
     display: flex;
-    gap: 6px;
+    gap: 5px;
 }
 
 /* =========================================================
@@ -106,23 +104,24 @@ main,
 
 .thekenkasse-summary-bar {
     display: flex;
-    gap: 12px;
+    gap: 10px;
     flex-wrap: wrap;
-    margin-bottom: 8px;
+    margin-bottom: 5px;
 }
 
 .summary-card {
     flex: 1;
-    min-width: 150px;
+    min-width: 140px;
     background: #f8f9fa;
     border: 1px solid #ddd;
-    border-radius: 10px;
+    border-radius: 8px;
     padding: 2px 4px;
     text-align: center;
+    font-size: 11px;
 }
 
     .summary-card .value {
-        font-size: 16px;
+        font-size: 14px;
         font-weight: bold;
     }
 
@@ -130,7 +129,6 @@ main,
     background: #fffbe6;
     border-left: 5px solid #f1c40f;
 }
-
 
 .vorjahr-card {
     background: #eef7ff;
@@ -143,73 +141,67 @@ main,
 
 .pdf-row {
     display: grid;
-    grid-template-columns: 90px 480px 120px !important;
+    grid-template-columns: 82px 1fr 110px !important;
     align-items: center;
+    gap: 8px;
     width: 100%;
     box-sizing: border-box;
-    padding: 6px 8px;
+    padding: 3px 8px;
     border: 1px solid #ddd;
     background: #fff;
 }
 
-
-    .pdf-row.amount {
-        text-align: right;
-        font-variant-numeric: tabular-nums;
-    }
-
-    .pdf-row.einnahme .amount {
-        color: #1e7e34;
-    }
-
-    .pdf-row.ausgabe .amount {
-        color: #c82333;
-    }
-
-.thekenkasse-card {
-    padding: 1px 8px;
-    border-radius: 10px;
+.col.date {
+    font-size: 11px !important;
 }
 
-.thekenkasse-row-grid {
-    display: grid;
-    grid-template-columns: 90px 1fr 120px;
-    grid-template-rows: auto;
-    row-gap: 2px;
+.thekenkasse-middle {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1px;
+    min-width: 0;
 }
 
-.thekenkasse-datum,
+.thekenkasse-kategorie-zeile {
+    display: grid !important;
+    grid-template-columns: 1fr 160px !important;
+    align-items: baseline !important;
+    gap: 16px;
+    width: 100%;
+}
+
 .thekenkasse-kategorie,
-.thekenkasse-betrag {
-    font-size: 12px;
+.thekenkasse-beleg {
+    font-size: 11px !important;
+    line-height: 1.15 !important;
+}
+
+.thekenkasse-kategorie {
+    font-weight: 600;
+    min-width: 0;
+}
+
+.thekenkasse-beleg {
+    font-weight: 600;
+    color: #333 !important;
+    text-align: left !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .thekenkasse-kommentar {
-    font-size: 10px;
-    line-height: 1.0;
+    font-size: 9.5px !important;
+    line-height: 1.05 !important;
     color: #777;
     margin: 0;
     padding: 0;
 }
 
-.middle {
-    display: flex;
-    flex-direction: column;
-}
-
-.category {
-    font-weight: bold;
-}
-
-.comment {
-    font-size: 12px;
-    color: gray;
-    margin-top: 2px;
-}
-.thekenkasse-middle {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
+.col.amount {
+    font-size: 11px !important;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
 }
 
 .amount.einnahme {
@@ -231,6 +223,7 @@ main,
     color: #c82333;
     font-weight: 700;
 }
+
 /* =========================================================
    📄 PAGE BREAK
 ========================================================= */
@@ -246,12 +239,11 @@ main,
         break-after: auto;
     }
 
-
 .page-number {
     text-align: right;
-    font-size: 12px;
+    font-size: 11px;
     color: #666;
-    margin-top: 10px;
+    margin-top: 4px;
 }
 
 /* =========================================================
@@ -260,18 +252,10 @@ main,
 
 @media print {
 
-    /* =====================================================
-       PAGE SETUP
-    ===================================================== */
-
     @page {
         size: A4;
-        margin: 10mm; /* sichtbare Ränder */
+        margin: 8mm;
     }
-
-    /* =====================================================
-       IMPORTANT: PRINT COLORS AKTIVIEREN
-    ===================================================== */
 
     html, body {
         margin: 0 !important;
@@ -281,10 +265,6 @@ main,
         print-color-adjust: exact;
     }
 
-    /* =====================================================
-       APP SHELL AUSBLENDEN
-    ===================================================== */
-
     .sidebar,
     .top-row,
     nav,
@@ -292,10 +272,6 @@ main,
     button {
         display: none !important;
     }
-
-    /* =====================================================
-       LAYOUT RESET (WICHTIG)
-    ===================================================== */
 
     #app,
     .page,
@@ -309,22 +285,14 @@ main,
         display: block !important;
     }
 
-    /* =====================================================
-       PRINT CONTAINER (A4 AREA)
-    ===================================================== */
-
     .thekenkasse-print-page {
         width: 100% !important;
-        min-height: 297mm;
+        min-height: auto;
         margin: 0 !important;
-        padding: 10mm !important;
+        padding: 0 !important;
         box-sizing: border-box !important;
         background: white !important;
     }
-
-    /* =====================================================
-       PAGE BREAKS
-    ===================================================== */
 
     .pdf-page {
         display: block;
